@@ -1,0 +1,31 @@
+{
+  "transactions": [
+    {
+      "id": 6,
+      "date": "2026-11-13",
+      "kind": "income",
+      "category": "Salary",
+      "amount": 50000.0,
+      "description": "Earned"
+    },
+    {
+      "id": 7,
+      "date": "2026-11-13",
+      "kind": "expense",
+      "category": "Food",
+      "amount": 12500.0,
+      "description": "Bought some grocery"
+    },
+    {
+      "id": 8,
+      "date": "2026-12-01",
+      "kind": "expense",
+      "category": "Food",
+      "amount": 1000.0,
+      "description": "Groceries"
+    }
+  ],
+  "budgets": {
+    "Shopping": 10000.0
+  }
+}
