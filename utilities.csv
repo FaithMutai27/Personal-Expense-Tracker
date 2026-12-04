@@ -1,0 +1,4 @@
+id,date,type,category,amount,description
+6,2026-11-13,income,Salary,50000.00,Earned
+7,2026-11-13,expense,Food,12500.00,Bought some grocery
+8,2026-12-01,expense,Food,1000.00,Groceries
