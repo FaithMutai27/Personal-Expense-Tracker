@@ -1,8 +1,13 @@
-"""Core logic for the Budget Tracker.
+"""
+budget_core.py
+
+Core logic for the Budget Tracker.
 
 This module contains all data handling, calculations and file reading/writing.
 It has NO user-interface code, so the text-based version (budget_cli.py) and
 the GUI version (budget_gui.py) both import and share it.
+
+GenAI acknowledgement: Claude (Anthropic) was used only to review this code.
 """
 
 from __future__ import annotations
