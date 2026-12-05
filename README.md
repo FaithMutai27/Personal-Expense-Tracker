@@ -10,6 +10,7 @@ A Python application for recording income and expenses, with two interfaces: a c
 - Set and remove category budgets, and check budget status for a month
 - Export transactions to CSV
 - Data saved to `budget_data.json`, shared by both versions, so a record added in one appears in the other
+  
 ## Requirements
 
 - Python 3.9 or higher
